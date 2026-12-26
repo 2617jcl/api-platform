@@ -1,0 +1,19 @@
+# IDE / 工具目录
+.idea/
+*.iml
+.vscode/
+.workbuddy/
+
+# 后端编译产物
+target/
+HELP.md
+
+# 前端依赖与构建产物
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# 日志与临时文件
+*.log
+*.tmp
